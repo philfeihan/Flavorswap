@@ -1,0 +1,3 @@
+Options Indexes
+IndexOptions FancyIndexing
+AddDescription "Mini-conference Schedule" dt-mini-conf.pdf
