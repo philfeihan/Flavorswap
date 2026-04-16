@@ -1,5 +1,0 @@
-AddHandler cgi-script .py
-AuthType Basic
-AuthName "Restricted Area"
-AuthUserFile /users/grad/fhan/public_html/dgin5201/e9/.htpasswd
-Require user dt
